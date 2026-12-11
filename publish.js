@@ -37,7 +37,7 @@ var emails = [
 ];
 
 var urls=[
-	'zlbesjtu.cc', 
+	'osytmbzb.cc', 
 ];                                                                                                                  
 
 var JumpPage="91qbj.com";
